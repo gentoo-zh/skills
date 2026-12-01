@@ -7,7 +7,7 @@ Read the overlay checkout's `AGENTS.md` first. Rule paths below are relative to 
 
 Placeholders: none. Each reference declares its own.
 
-Load `.agents/rules/git-workflow.md` before editing, `.agents/rules/qa.md` before validation, and `.agents/rules/pr-text.md` before commit or PR preparation. Follow `Read with:` links for the affected surface:
+Load `.agents/rules/git-workflow.md` before editing, `.agents/rules/qa.md` before validation, and `.agents/rules/pr-text.md` before commit or PR preparation. When opening or editing a pull request, keep the overlay pull request template and meet every requirement it states. Follow `Read with:` links for the affected surface:
 
 | Surface | Overlay rule |
 | --- | --- |
